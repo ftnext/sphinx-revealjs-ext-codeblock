@@ -30,6 +30,7 @@ classifiers = [
   "Programming Language :: Python :: 3.12",
   "Programming Language :: Python :: 3.13",
   "Programming Language :: Python :: 3.14",
+  "Programming Language :: Python :: 3.15",
 ]
 dependencies = ["sphinx-revealjs", "sphinxcontrib-extdevhelper-kasane"]
 
@@ -44,7 +45,7 @@ path = "src/sphinx_revealjs_ext_codeblock/__about__.py"
 [tool.hatch.envs.hatch-test]
 extra-dependencies = ["beautifulsoup4"]
 [[tool.hatch.envs.hatch-test.matrix]]
-python = ["3.10", "3.11", "3.12", "3.13", "3.14"]
+python = ["3.10", "3.11", "3.12", "3.13", "3.14", "3.15"]
 
 [tool.hatch.envs.types]
 extra-dependencies = [
